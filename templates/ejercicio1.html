@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 1</title>
+    <title>Calculo de compras</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
 </head>
 <body>
     <main class="panel">
-        <h1>Ejercicio 1</h1>
+        <h1>Calculo de compras</h1>
         <form method="post" action="{{ url_for('ejercicio1') }}">
             <label for="nombre">Ingresa tu nombre</label>
-            <input id="nombre" name="nombre" type="text" required>
+            <input id="nombre" name="nombre" value="{{ request.form.get('nombre', '') }}" type="text" required>
 
             <label for="edad">Ingresa tu edad</label>
-            <input id="edad" name="edad" type="number" min="0" required>
+            <input id="edad" name="edad" value="{{ request.form.get('edad', '') }}" type="number" min="0" required>
 
             <label for="cantidad">Ingresa la cantidad de tarros de pintura a comprar</label>
-            <input id="cantidad" name="cantidad" type="number" min="1" required>
+            <input id="cantidad" name="cantidad" value="{{ request.form.get('cantidad', '') }}" type="number" min="1" required>
 
             <button type="submit">Calcular</button>
         </form>

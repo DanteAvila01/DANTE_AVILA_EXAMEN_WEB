@@ -31,7 +31,7 @@ body {
 }
 
 .boton-acceso {
-    background-color: #56790d;
+    background-color: #8ab519;
 }
 
 .boton-menu:focus-visible {
@@ -39,7 +39,7 @@ body {
     outline-offset: 4px;
 }
 .panel {
-    width: min(380px, calc(100% - 72px));
+    width: min(500px, calc(100% - 72px));
     margin: 36px auto;
     padding: 24px;
     background-color: #fff;

@@ -64,7 +64,7 @@ def ejercicio2():
     if cuenta and cuenta["contrasena"] == contrasena:
         mensaje = f"Bienvenido {cuenta['rol']} {usuario}"
     else:
-        mensaje = "El usuario y la contraseña son incorrectos"
+        mensaje = "Usuario o contraseña incorrectos"
 
     return render_template("resultado_acceso.html", mensaje=mensaje)
 

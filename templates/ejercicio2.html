@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 2</title>
+    <title>Inicio de sesión</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
 </head>
 <body>
     <main class="panel">
-        <h1>Ejercicio 2</h1>
+        <h1>Inicio de sesión</h1>
         <form method="post" action="{{ url_for('ejercicio2') }}">
-            <label for="usuario">Ingresa tu usuario</label>
-            <input id="usuario" name="usuario" type="text"
+            <label for="usuario">Ingresa tu nombre</label>
+            <input id="usuario" name="usuario" value="{{ request.form.get('usuario', '') }}" type="text"
                    autocomplete="username" required>
 
             <label for="contrasena">Ingresa tu contraseña</label>
